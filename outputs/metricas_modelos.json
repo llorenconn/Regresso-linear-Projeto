@@ -1,0 +1,17 @@
+{
+  "rows_original": 7203,
+  "rows_model": 6233,
+  "removed_rows": 970,
+  "simple_intercept": 600.5674197733099,
+  "simple_coef_metragem": 21.03139546991824,
+  "simple_train_r2": 0.32521361076355926,
+  "simple_test_r2": 0.3383562133328111,
+  "multi_intercept": 797.1517378968074,
+  "multi_train_r2": 0.43611554034774336,
+  "multi_test_r2": 0.4258140048073472,
+  "strongest_correlations": {
+    "Metragem": 0.5726936852941321,
+    "Valor_Condominio": 0.5413167208463661,
+    "N_Vagas": 0.47887011947267744
+  }
+}
